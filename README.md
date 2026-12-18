@@ -6,6 +6,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F5C518&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Android+Developer+(Kotlin);Cybersecurity+%26+Networking;Founder+of+packetandpixel" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/mahmoud-mohamed-cyber"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.youtube.com/channel/UCB6s3Jb_caIMJPdc0R1KoFA"><img src="https://img.shields.io/badge/YouTube-PacketAndPixel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@packetandpixel"><img src="https://img.shields.io/badge/TikTok-@packetandpixel-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 <a href="mailto:mahmoudmahmodmahmoud122@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-f5c518?style=for-the-badge&logo=gmail&logoColor=black" /></a>
 <img src="https://komarev.com/ghpvc/?username=mahmoud-mohamed-sec&color=f5c518&style=for-the-badge&label=Profile+Views" />
 
@@ -20,6 +22,7 @@
 - 🔐 Passionate about **Cybersecurity** and **Networking**
 - 🚀 Founder of **packetandpixel** — a bilingual (Arabic / English) cybersecurity academy
 - 🎓 Certified through Coursera programs by **Microsoft**, **Google**, **Wiley** and **Packt**
+- 🎥 I share one tech idea a day on [**YouTube**](https://www.youtube.com/channel/UCB6s3Jb_caIMJPdc0R1KoFA) and [**TikTok**](https://www.tiktok.com/@packetandpixel)
 - 💼 Connect with me on [**LinkedIn**](https://www.linkedin.com/in/mahmoud-mohamed-cyber)
 - 📫 Reach me at **mahmoudmahmodmahmoud122@gmail.com**
 
@@ -48,7 +51,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 🛡️ [**packetandpixel**](https://github.com/mahmoud-mohamed-sec/packetandpixel00) | Bilingual cybersecurity learning platform with paid courses, 2FA, audit logs, certificates and admin dashboard | TypeScript · Full-Stack |
+| 🛡️ [**packetandpixel**](https://github.com/mahmoud-mohamed-sec/packetandpixel) | Bilingual cybersecurity learning platform with paid courses, 2FA, audit logs, certificates and admin dashboard | TypeScript · Full-Stack |
 | 📱 [**Dir3 (درع)**](https://github.com/mahmoud-mohamed-sec/dir3) | Arabic anti-scam & digital-safety Android app | Kotlin · Android |
 | 🎯 [**CyberGateX**](https://github.com/mahmoud-mohamed-sec/cybergatex-mobile) | Learn cybersecurity on Android: 14 interactive CTF challenges, XP and certificates | Kotlin · Android |
 
