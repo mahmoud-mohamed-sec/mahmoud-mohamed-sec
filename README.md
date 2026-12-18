@@ -49,8 +49,8 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🛡️ [**packetandpixel**](https://github.com/mahmoud-mohamed-sec/packetandpixel00) | Bilingual cybersecurity learning platform with paid courses, 2FA, audit logs, certificates and admin dashboard | TypeScript · Full-Stack |
-| 📱 **Dir3 (درع)** | Arabic anti-scam & digital-safety Android app | Kotlin · Android |
-| 🎯 **CyberGateX** | Interactive cybersecurity learning with CTFs, levels and certificates | Full-Stack · Mobile |
+| 📱 [**Dir3 (درع)**](https://github.com/mahmoud-mohamed-sec/dir3) | Arabic anti-scam & digital-safety Android app | Kotlin · Android |
+| 🎯 [**CyberGateX**](https://github.com/mahmoud-mohamed-sec/cybergatex-mobile) | Learn cybersecurity on Android: 14 interactive CTF challenges, XP and certificates | Kotlin · Android |
 
 ---
 
