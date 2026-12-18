@@ -5,6 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F5C518&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Android+Developer+(Kotlin);Cybersecurity+%26+Networking;Founder+of+packetandpixel" alt="Typing SVG" />
 
+<a href="https://www.linkedin.com/in/mahmoud-mohamed-cyber"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mahmoudmahmodmahmoud122@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-f5c518?style=for-the-badge&logo=gmail&logoColor=black" /></a>
 <img src="https://komarev.com/ghpvc/?username=mahmoud-mohamed-sec&color=f5c518&style=for-the-badge&label=Profile+Views" />
 
@@ -19,6 +20,7 @@
 - 🔐 Passionate about **Cybersecurity** and **Networking**
 - 🚀 Founder of **packetandpixel** — a bilingual (Arabic / English) cybersecurity academy
 - 🎓 Certified through Coursera programs by **Microsoft**, **Google**, **Wiley** and **Packt**
+- 💼 Connect with me on [**LinkedIn**](https://www.linkedin.com/in/mahmoud-mohamed-cyber)
 - 📫 Reach me at **mahmoudmahmodmahmoud122@gmail.com**
 
 ---
