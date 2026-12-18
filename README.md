@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f5c518&height=180&section=header&text=Mahmoud%20Mohamed&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Cybersecurity%20%26%20Networking&descAlignY=58&descSize=16" width="100%"/>
+<h1>Hi 👋, I'm Mahmoud Mohamed</h1>
+<h3>Full-Stack Developer · Cybersecurity & Networking · Egypt 🇪🇬</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F5C518&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Android+Developer+(Kotlin);Cybersecurity+%26+Networking;Founder+of+packetandpixel" alt="Typing SVG" />
 
@@ -67,7 +68,5 @@
 <div align="center">
 
 ### 💡 *"Code · Learn · Build · Grow"*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c518,100:0d1117&height=100&section=footer" width="100%"/>
 
 </div>
