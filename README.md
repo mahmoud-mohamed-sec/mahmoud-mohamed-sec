@@ -1,16 +1,73 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mahmoud-mohamed-sec/mahmoud-mohamed-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f5c518&height=180&section=header&text=Mahmoud%20Mohamed&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Cybersecurity%20%26%20Networking&descAlignY=58&descSize=16" width="100%"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F5C518&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Android+Developer+(Kotlin);Cybersecurity+%26+Networking;Founder+of+packetandpixel" alt="Typing SVG" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="mailto:mahmoudmahmodmahmoud122@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-f5c518?style=for-the-badge&logo=gmail&logoColor=black" /></a>
+<img src="https://komarev.com/ghpvc/?username=mahmoud-mohamed-sec&color=f5c518&style=for-the-badge&label=Profile+Views" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🌍 Based in **Egypt**
+- 💻 Full-Stack Web Developer & Android Developer (Kotlin)
+- 🔐 Passionate about **Cybersecurity** and **Networking**
+- 🚀 Founder of **packetandpixel** — a bilingual (Arabic / English) cybersecurity academy
+- 🎓 Certified through Coursera programs by **Microsoft**, **Google**, **Wiley** and **Packt**
+- 📫 Reach me at **mahmoudmahmodmahmoud122@gmail.com**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nodejs,tailwind&perline=8" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,linux,bash,git&perline=8" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=github,vscode,figma&perline=8" />
+
+</div>
+
+### 🔐 Security & Networking
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🛡️ [**packetandpixel**](https://github.com/mahmoud-mohamed-sec/packetandpixel00) | Bilingual cybersecurity learning platform with paid courses, 2FA, audit logs, certificates and admin dashboard | TypeScript · Full-Stack |
+| 📱 **Dir3 (درع)** | Arabic anti-scam & digital-safety Android app | Kotlin · Android |
+| 🎯 **CyberGateX** | Interactive cybersecurity learning with CTFs, levels and certificates | Full-Stack · Mobile |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mahmoud-mohamed-sec&show_icons=true&theme=github_dark&hide_border=true&title_color=f5c518&icon_color=f5c518" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-mohamed-sec&layout=compact&theme=github_dark&hide_border=true&title_color=f5c518" />
+
+<img src="https://streak-stats.demolab.com?user=mahmoud-mohamed-sec&theme=github-dark-blue&hide_border=true&ring=f5c518&fire=f5c518&currStreakLabel=f5c518" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 *"Code · Learn · Build · Grow"*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c518,100:0d1117&height=100&section=footer" width="100%"/>
+
+</div>
